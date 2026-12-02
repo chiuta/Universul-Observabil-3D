@@ -36,7 +36,7 @@ Verificado por auditoria: sem pedidos de rede no carregamento. Os tipos de letra
 - As citações BibTeX da aplicação (botão «Citar esta aplicação» e `catalog.html`) não têm campo DOI: a aplicação ainda não tem um DOI Zenodo; o campo falso foi removido (ronda 2).
 
 ## Licença
-MIT, conforme o cabeçalho dos ficheiros; veja `LICENSE`. A página também inclui menções à ASFAN-România.
+Apache-2.0, conforme o cabeçalho dos ficheiros; veja `LICENSE`. A página também inclui menções à ASFAN-România.
 
 ## Direitos e atribuição
 A aplicação e o código pertencem ao autor (licença MIT, veja `LICENSE`). Os dados astronómicos provêm de publicações e catálogos públicos (NED, SIMBAD, arXiv, Planck 2018); os direitos sobre materiais de terceiros pertencem aos respetivos titulares, e a licença MIT não os abrange. Se é titular de direitos ou uma pessoa mencionada e deseja a correção ou a retirada, escreva para alexio@trom.tf; respondemos em 7 dias.

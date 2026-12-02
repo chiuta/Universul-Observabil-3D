@@ -39,7 +39,7 @@ Verificat prin audit: fără cereri de rețea la încărcare. Fonturile sunt inc
 - Citațiile BibTeX ale aplicației (butonul „Citează această aplicație” și `catalog.html`) nu au câmp DOI: aplicația nu are încă un DOI Zenodo; câmpul fals a fost eliminat (rundă 2).
 
 ## Licență
-MIT, conform antetului din fișiere; vezi `LICENSE`. Pagina poartă și mențiuni ASFAN-România.
+Apache-2.0, conform antetului din fișiere; vezi `LICENSE`. Pagina poartă și mențiuni ASFAN-România.
 
 ## Drepturi și atribuire
 Aplicația și codul aparțin autorului (licență MIT, vezi `LICENSE`). Datele astronomice provin din publicații și cataloage publice (NED, SIMBAD, arXiv, Planck 2018); drepturile asupra materialelor terțe aparțin titularilor, iar licența MIT nu le acoperă. Dacă ești titular de drepturi sau persoană menționată și dorești corectarea sau retragerea, scrie la alexio@trom.tf; răspundem în 7 zile.

@@ -36,7 +36,7 @@ Auditon ellenőrizve: betöltéskor nincs hálózati kérés. A betűtípusok be
 - Az alkalmazás BibTeX-hivatkozásainak („Az alkalmazás hivatkozása” gomb és `catalog.html`) nincs DOI mezője: az alkalmazásnak még nincs Zenodo DOI-ja; a hamis mezőt eltávolították (2. kör).
 
 ## Licenc
-MIT, a fájlok fejléce szerint; lásd a `LICENSE` fájlt. Az oldalon az ASFAN-România említése is szerepel.
+Apache-2.0, a fájlok fejléce szerint; lásd a `LICENSE` fájlt. Az oldalon az ASFAN-România említése is szerepel.
 
 ## Jogok és forrásmegjelölés
 Az alkalmazás és a kód a szerzőé (MIT licenc, lásd `LICENSE`). A csillagászati adatok nyilvános publikációkból és katalógusokból származnak (NED, SIMBAD, arXiv, Planck 2018); a harmadik felek anyagaihoz fűződő jogok jogtulajdonosaikat illetik, és az MIT licenc nem terjed ki rájuk. Ha Ön jogtulajdonos vagy említett személy, és helyesbítést vagy visszavonást kér, írjon az alexio@trom.tf címre; 7 napon belül válaszolunk.
