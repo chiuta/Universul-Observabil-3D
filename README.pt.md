@@ -39,7 +39,7 @@ Verificado por auditoria: sem pedidos de rede no carregamento. Os tipos de letra
 Apache-2.0, conforme o cabeçalho dos ficheiros; veja `LICENSE`. A página também inclui menções à ASFAN-România.
 
 ## Direitos e atribuição
-A aplicação e o código pertencem ao autor (licença MIT, veja `LICENSE`). Os dados astronómicos provêm de publicações e catálogos públicos (NED, SIMBAD, arXiv, Planck 2018); os direitos sobre materiais de terceiros pertencem aos respetivos titulares, e a licença MIT não os abrange. Se é titular de direitos ou uma pessoa mencionada e deseja a correção ou a retirada, escreva para alexio@trom.tf; respondemos em 7 dias.
+A aplicação e o código pertencem ao autor (licença Apache-2.0, veja `LICENSE`). Os dados astronómicos provêm de publicações e catálogos públicos (NED, SIMBAD, arXiv, Planck 2018); os direitos sobre materiais de terceiros pertencem aos respetivos titulares, e a licença Apache-2.0 não os abrange. Se é titular de direitos ou uma pessoa mencionada e deseja a correção ou a retirada, escreva para alexio@trom.tf; respondemos em 7 dias.
 
 Auditoria: 2026-10-10; ronda 2: 2026-10-11 (removido o DOI de substituição das citações, `connect-src 'self'`).
 Ronda 3: 2026-10-11 (formulações «à data do catálogo», fontes para os recordes, gestos iOS limitados à tela).

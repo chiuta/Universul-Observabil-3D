@@ -39,7 +39,7 @@ Auditon ellenőrizve: betöltéskor nincs hálózati kérés. A betűtípusok be
 Apache-2.0, a fájlok fejléce szerint; lásd a `LICENSE` fájlt. Az oldalon az ASFAN-România említése is szerepel.
 
 ## Jogok és forrásmegjelölés
-Az alkalmazás és a kód a szerzőé (MIT licenc, lásd `LICENSE`). A csillagászati adatok nyilvános publikációkból és katalógusokból származnak (NED, SIMBAD, arXiv, Planck 2018); a harmadik felek anyagaihoz fűződő jogok jogtulajdonosaikat illetik, és az MIT licenc nem terjed ki rájuk. Ha Ön jogtulajdonos vagy említett személy, és helyesbítést vagy visszavonást kér, írjon az alexio@trom.tf címre; 7 napon belül válaszolunk.
+Az alkalmazás és a kód a szerzőé (Apache-2.0 licenc, lásd `LICENSE`). A csillagászati adatok nyilvános publikációkból és katalógusokból származnak (NED, SIMBAD, arXiv, Planck 2018); a harmadik felek anyagaihoz fűződő jogok jogtulajdonosaikat illetik, és az Apache-2.0 licenc nem terjed ki rájuk. Ha Ön jogtulajdonos vagy említett személy, és helyesbítést vagy visszavonást kér, írjon az alexio@trom.tf címre; 7 napon belül válaszolunk.
 
 Audit: 2026-10-10; 2. kör: 2026-10-11 (a helyőrző DOI eltávolítva a hivatkozásokból, `connect-src 'self'`).
 3. kör: 2026-10-11 („a katalógus dátumához” megfogalmazások, források a rekordokhoz, az iOS-gesztusok a vászonra korlátozva).

@@ -39,7 +39,7 @@ Verificato con audit: nessuna richiesta di rete al caricamento. I font sono incl
 Apache-2.0, secondo l'intestazione dei file; vedi `LICENSE`. La pagina riporta anche menzioni di ASFAN-România.
 
 ## Diritti e attribuzione
-L'applicazione e il codice appartengono all'autore (licenza MIT, vedi `LICENSE`). I dati astronomici provengono da pubblicazioni e cataloghi pubblici (NED, SIMBAD, arXiv, Planck 2018); i diritti sui materiali di terzi appartengono ai rispettivi titolari e la licenza MIT non li copre. Se sei titolare di diritti o una persona menzionata e desideri la correzione o il ritiro, scrivi a alexio@trom.tf; rispondiamo entro 7 giorni.
+L'applicazione e il codice appartengono all'autore (licenza Apache-2.0, vedi `LICENSE`). I dati astronomici provengono da pubblicazioni e cataloghi pubblici (NED, SIMBAD, arXiv, Planck 2018); i diritti sui materiali di terzi appartengono ai rispettivi titolari e la licenza Apache-2.0 non li copre. Se sei titolare di diritti o una persona menzionata e desideri la correzione o il ritiro, scrivi a alexio@trom.tf; rispondiamo entro 7 giorni.
 
 Audit: 2026-10-10; round 2: 2026-10-11 (rimosso il DOI segnaposto dalle citazioni, `connect-src 'self'`).
 Round 3: 2026-10-11 (formulazioni «alla data del catalogo», fonti per i record, gesti iOS limitati al canvas).
