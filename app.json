@@ -4,7 +4,7 @@
   "name": "Universul Observabil · 3D · Galaxii & Distanțe",
   "version": "2.3.5",
   "updated": "2026-12-13",
-  "description": "Hartă 3D interactivă a Universului observabil — peste 115 galaxii, 12 orizonturi cosmice, scară logaritmică de la Calea Lactee până la CMB (45,6 Gly). Date JWST până la z=14,44 (MoM-z14, mai 2026).",
+  "description": "Hartă 3D interactivă a Universului observabil: peste 115 galaxii, 12 orizonturi cosmice, scară logaritmică de la Calea Lactee până la CMB.",
   "egress": [],
   "permissions": [
     "geolocation",
@@ -23,8 +23,8 @@
     "universul-observabil-3d.perf-defaults-v1",
     "universul-observabil-3d.tours"
   ],
-  "sizeBytes": 2740360,
-  "sha256": "0d8b4a954f5f12e93fd4bb569d00bda8a02df7cd80b66d197caf75c547f98f08",
+  "sizeBytes": 2741674,
+  "sha256": "9fd86068a6de0cc961a6000911dfcd620c0d172f7f972aabff55fd0c350637d9",
   "csp": {
     "present": true,
     "directives": {
@@ -81,7 +81,7 @@
     ]
   },
   "kit": {
-    "version": "1.8.2",
+    "version": "1.8.3",
     "modules": [
       "core",
       "store",

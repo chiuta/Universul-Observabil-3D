@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://universul-observabil-3d.chiuta.ro/sitemap.xml
