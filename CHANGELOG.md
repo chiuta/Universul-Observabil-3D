@@ -7,6 +7,10 @@ Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README
 Audit adversarial (13 decembrie 2026):
 
 - Reparat: aplicația nu mai pornea. Scriptul principal fusese modificat la relicențiere (2 decembrie) fără recalcularea hash-ului din Content-Security-Policy, așa că browserul îl bloca. Hash-ul a fost refăcut (și suma SHA-256 din eticheta „Transparență”).
+- Securitate: numele și descrierea obiectelor aduse prin „Importă CSV” (fișier sau drag & drop) se afișează ca text, nu ca HTML. Înainte, un fișier CSV primit de la altcineva putea injecta în panoul obiectului elemente HTML (de pildă un link fals care acoperea tot ecranul). Obiectele din catalogul încorporat nu sunt afectate.
+- Robustețe: parametrii din linkul de partajare sunt validați: `w` trebuie să fie unul dintre modurile de undă cunoscute, iar `t` un număr între 0 și 138. Un link modificat de mână nu mai lasă starea pe jumătate aplicată.
+- Paginile statice `catalog*.html`: politica CSP interzice acum orice script (`script-src 'none'`; înainte permitea `'unsafe-inline'`, deși paginile nu au scripturi); `canonical` arată spre acest domeniu, cu `hreflang` între cele opt limbi.
+- SEO: descriere de 110–160 de caractere, `canonical`, Open Graph și Twitter (imagine din depozit), JSON-LD `WebApplication`, `meta referrer`, `robots.txt`, `sitemap.xml`.
 
 ## 2.3.4 — 2026-11-30
 
