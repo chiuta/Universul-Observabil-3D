@@ -39,7 +39,7 @@ Per Audit geprüft: keine Netzwerkanfragen beim Laden. Die Schriftarten sind ent
 Apache-2.0, gemäß dem Kopf der Dateien; siehe `LICENSE`. Die Seite trägt auch Erwähnungen von ASFAN-România.
 
 ## Rechte und Namensnennung
-Die Anwendung und der Code gehören dem Autor (MIT-Lizenz, siehe `LICENSE`). Die astronomischen Daten stammen aus öffentlichen Veröffentlichungen und Katalogen (NED, SIMBAD, arXiv, Planck 2018); die Rechte an Materialien Dritter gehören ihren Inhabern, und die MIT-Lizenz deckt sie nicht ab. Wenn Sie Rechteinhaber oder eine erwähnte Person sind und eine Berichtigung oder Rücknahme wünschen, schreiben Sie an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
+Die Anwendung und der Code gehören dem Autor (Apache-2.0-Lizenz, siehe `LICENSE`). Die astronomischen Daten stammen aus öffentlichen Veröffentlichungen und Katalogen (NED, SIMBAD, arXiv, Planck 2018); die Rechte an Materialien Dritter gehören ihren Inhabern, und die Apache-2.0-Lizenz deckt sie nicht ab. Wenn Sie Rechteinhaber oder eine erwähnte Person sind und eine Berichtigung oder Rücknahme wünschen, schreiben Sie an alexio@trom.tf; wir antworten innerhalb von 7 Tagen.
 
 Audit: 2026-10-10; Runde 2: 2026-10-11 (Platzhalter-DOI aus den Zitaten entfernt, `connect-src 'self'`).
 Runde 3: 2026-10-11 (Formulierungen „zum Stand des Katalogs“, Quellen für Rekorde, iOS-Gesten auf den Canvas beschränkt).
