@@ -2,6 +2,10 @@
 
 Format: SemVer (MAJOR.MINOR.PATCH). Intrările mai vechi sunt copiate din README (secțiunea „History / Changelog”), neschimbate.
 
+## Nepublicat
+
+- Import CSV mai robust: fișiere de maximum 2 MB și 2000 de linii (avertisment tradus în cele 8 limbi), validare Dec ∈ [−90°, +90°] și distanță ≥ 0, BOM ignorat, aceeași cale de citire pentru selectorul de fișier și pentru drag & drop. Test nou `tests/csv-limits.test.mjs`.
+
 ## 2.3.5 — 2026-12-13
 
 Audit adversarial (13 decembrie 2026):
