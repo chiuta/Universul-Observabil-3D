@@ -23,8 +23,8 @@
     "universul-observabil-3d.perf-defaults-v1",
     "universul-observabil-3d.tours"
   ],
-  "sizeBytes": 2772492,
-  "sha256": "9cff912f7c57fd90af647657978061628b6086a5a19420e1ace2ef12010ce7fd",
+  "sizeBytes": 2772680,
+  "sha256": "9403a130edd372eefdb8df0d54b9fa453f575f34ae300dd6624f3caa89c59040",
   "csp": {
     "present": true,
     "directives": {
@@ -110,5 +110,16 @@
     "up3-onboarded-v2",
     "up3-gentle-start",
     "univers_obs_bk"
-  ]
+  ],
+  "quality": {
+    "scores": {
+      "perf": 25,
+      "a11y": 100,
+      "bp": 100,
+      "seo": 100
+    },
+    "date": "2026-12-18",
+    "tool": "Lighthouse 12.8.2",
+    "note": "emulare mobil, rețea 4G încetinită, server local fără compresie"
+  }
 }
