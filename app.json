@@ -23,8 +23,8 @@
     "universul-observabil-3d.perf-defaults-v1",
     "universul-observabil-3d.tours"
   ],
-  "sizeBytes": 2741674,
-  "sha256": "9fd86068a6de0cc961a6000911dfcd620c0d172f7f972aabff55fd0c350637d9",
+  "sizeBytes": 2772492,
+  "sha256": "9cff912f7c57fd90af647657978061628b6086a5a19420e1ace2ef12010ce7fd",
   "csp": {
     "present": true,
     "directives": {
@@ -72,6 +72,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
@@ -92,6 +93,7 @@
       "share",
       "ux",
       "label",
+      "quality",
       "bundle",
       "qr",
       "p2p",
