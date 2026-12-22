@@ -23,8 +23,8 @@
     "universul-observabil-3d.perf-defaults-v1",
     "universul-observabil-3d.tours"
   ],
-  "sizeBytes": 2774295,
-  "sha256": "4648a6a40623c5d193e543d24e6f9114496b630e4d538e9606dc20a5c362e8fd",
+  "sizeBytes": 2776733,
+  "sha256": "cbc9ca64e84e01aa42e5e321337c95d5f85f7849139edd4b82cd871176ecaf6c",
   "csp": {
     "present": true,
     "directives": {
@@ -37,7 +37,7 @@
       "base-uri": "'self'",
       "form-action": "'self'",
       "worker-src": "'self' blob:",
-      "script-src": "'self' sha256×16",
+      "script-src": "'self' sha256×17",
       "connect-src": "'self'",
       "manifest-src": "'self'",
       "upgrade-insecure-requests": "''"
