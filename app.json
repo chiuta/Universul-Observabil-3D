@@ -2,8 +2,8 @@
   "schema": 1,
   "slug": "universul-observabil-3d",
   "name": "Universul Observabil · 3D · Galaxii & Distanțe",
-  "version": "2.3.5",
-  "updated": "2026-12-13",
+  "version": "2.4.0",
+  "updated": "2026-12-26",
   "description": "Hartă 3D interactivă a Universului observabil: peste 115 galaxii, 12 orizonturi cosmice, scară logaritmică de la Calea Lactee până la CMB.",
   "egress": [],
   "permissions": [
@@ -23,8 +23,8 @@
     "universul-observabil-3d.perf-defaults-v1",
     "universul-observabil-3d.tours"
   ],
-  "sizeBytes": 2783041,
-  "sha256": "c293def8188cebe1e046970b77a98d63dbe57db3236e4c5dbe9ee50a4c802ffd",
+  "sizeBytes": 2783720,
+  "sha256": "1aa4e873b8bbb3b55adb310b13205e8509a22d5378f7bb10f6e336d4ae1c6a02",
   "csp": {
     "present": true,
     "directives": {
