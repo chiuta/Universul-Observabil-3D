@@ -95,10 +95,15 @@ check("import: titlul/nota sanitizate, fără injecție în listă", imp.n === 3
 await page.reload(); await page.waitForTimeout(3500);
 check("după reîncărcare: tururile persistă (3 rânduri, 3 în TOURS)", await ev(() => document.querySelectorAll("#utList .utRow").length === 3 && TOURS.filter(t => t.user).length === 3));
 // --- ștergere în doi pași
-await ev(() => document.querySelector("#utList .utRow button[aria-label^='Șterge']").click());
-check("ștergere: primul clic doar armează", await ev(() => utLoad().length) === 3);
-await ev(() => document.querySelector("#utList .utRow button.armed").click());
-check("ștergere: al doilea clic șterge", await ev(() => utLoad().length) === 2);
+// ambele clicuri într-un singur evaluate: butonul armat se dezarmează după 3 s, iar pe o mașină lentă drumurile dus-întors depășeau fereastra
+const del = await ev(() => {
+  document.querySelector("#utList .utRow button[aria-label^='Șterge']").click();
+  const n1 = utLoad().length, armed = document.querySelector("#utList .utRow button.armed");
+  if (armed) armed.click();
+  return {n1, armed: !!armed, n2: utLoad().length};
+});
+check("ștergere: primul clic doar armează", del.n1 === 3 && del.armed, del);
+check("ștergere: al doilea clic șterge", del.n2 === 2, del);
 // --- limbă
 await ev(() => uiSetLang("en")); await page.waitForTimeout(500);
 const en = await ev(() => ({h: document.querySelector("#utSec .drsec-title").textContent, b: document.querySelector("#utRecBtn .shareName").textContent, ph: document.getElementById("utName").placeholder, a: document.getElementById("utAdd").textContent}));
